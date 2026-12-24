@@ -4,6 +4,7 @@
 import random
 
 print("Let's play rock paper scissors")
+
 h = input()
 e = h.strip()
 u = e.lower()
