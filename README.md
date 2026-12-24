@@ -27,4 +27,4 @@ else:
         elif computer == "scissors" and u == "rock":
             print(w)
         else:
-            print(l)
+            print(l) 
